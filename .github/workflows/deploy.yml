@@ -47,7 +47,8 @@ jobs:
 
       - name: Tag Docker image
         run: |
-          docker tag lks-repo:$:${{ github.sha }} ${{ secrets.ECR_REGISTRY }}/lks-repo:${{ github.sha }}
+          docker tag  lks-repo:${{ github.sha }} ${{ secrets.ECR_REGISTRY }}/lks-repo:${{ github.sha }}
+
 
       - name: Push Docker image to ECR
         run: |
