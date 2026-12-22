@@ -1,0 +1,3 @@
+# Aplikasi ini hanya memakai library standar Python (http.server),
+# jadi tidak ada dependensi eksternal. File ini tetap dibutuhkan
+# karena workflow menjalankan: pip install -r requirements.txt
